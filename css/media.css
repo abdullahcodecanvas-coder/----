@@ -1,0 +1,46 @@
+
+@media screen and (max-width: 762px)
+{
+    .navbar-top{
+        width: 90%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    display: grid;
+  grid-template-columns: 1.3fr 0.1fr 0.8fr;
+  grid-template-rows: 0.2fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "action  "
+    " . "
+    "status"
+    ;
+    margin-top: 20px;
+    padding: 40px 15px;
+    background-color: #FCFCFE;
+    border-radius: 15px;
+    border: 2px solid #F5F6F7;
+}
+.right-navbar{
+  display: none;
+}
+.item-s{ 
+    display: flex;
+    flex-direction: column;
+
+}
+.b-table{
+    display: flex;
+    flex-direction: column;
+}
+.left-table {
+    overflow-x: scroll;
+}
+.card-s{
+     display: flex;
+    flex-direction: column;
+}
+}
